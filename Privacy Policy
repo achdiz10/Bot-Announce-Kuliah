@@ -1,0 +1,167 @@
+# Privacy Policy
+**KelasD. – Academic Assistant**
+
+*Last Updated: November 30, 2026*
+
+## 1. Introduction
+
+This Privacy Policy explains how KelasD. – Academic Assistant ("KelasD.", "the Bot", "we", "our", or "us") collects, processes, stores, and protects information when users interact with the Bot.
+
+KelasD. is a Discord-based academic assistant designed to help students monitor announcements, assignments, deadlines, and course information through integration with the ILMU² academic learning platform of UPN Veteran Jawa Timur.
+
+We are committed to handling user information responsibly and minimizing the data required to operate the Bot.
+
+## 2. Information We Collect
+
+Depending on the features used, KelasD. may process the following categories of information:
+
+### A. Discord Information
+
+- Discord user ID.
+- Discord server ID.
+- Discord channel ID.
+- Message IDs associated with Bot notifications.
+- Bot commands and interaction information.
+
+### B. Academic Information
+
+When users connect their academic accounts, KelasD. may process:
+
+- Course names and course identifiers.
+- Academic announcements.
+- Assignment titles and descriptions.
+- Assignment publication dates.
+- Assignment deadlines.
+- Assignment completion status, if available.
+- Links to relevant academic activities.
+
+KelasD. only intends to access academic information necessary to provide its features.
+
+### C. Technical Information
+
+The Bot may process limited technical information, including:
+
+- Synchronization timestamps.
+- Notification delivery status.
+- Error logs.
+- Bot operational status.
+- Information necessary to prevent duplicate notifications.
+
+## 3. How We Use Information
+
+Information processed by KelasD. may be used to:
+
+1. Retrieve academic announcements.
+2. Detect newly published assignments.
+3. Monitor assignment deadlines.
+4. Send deadline reminders.
+5. Synchronize academic information.
+6. Prevent duplicate notifications.
+7. Maintain Bot functionality and troubleshoot technical issues.
+8. Improve service reliability and security.
+
+We do not intend to use academic information for advertising, profiling, or unrelated commercial purposes.
+
+## 4. Academic Account Credentials
+
+If an integration requires academic account authentication, authentication information may be processed locally or through a secure authentication session, depending on the implementation.
+
+We aim to:
+
+- Avoid storing plain-text passwords.
+- Never request users to publish passwords or authentication tokens in Discord channels.
+- Restrict access to authentication-related files.
+- Protect session information from unauthorized access.
+
+Users should understand that browser session cookies and authentication tokens can provide access to their academic accounts and must be protected accordingly.
+
+## 5. Data Storage and Retention
+
+KelasD. may store operational information in a local database, such as SQLite.
+
+Stored information may include:
+
+- Academic activity identifiers.
+- Assignment and announcement records.
+- Deadline information.
+- Notification history.
+- Discord message references.
+- Synchronization records.
+
+Information is retained only for as long as reasonably necessary to operate the Bot, maintain notification history, or fulfill legitimate operational purposes.
+
+Users may request deletion of their stored information through the project maintainer.
+
+## 6. Data Sharing and Disclosure
+
+KelasD. does not intend to sell, rent, or trade personal information.
+
+Information may be processed by third-party services required for Bot functionality, including:
+
+- **Discord:** For Bot communication and notification delivery.
+- **ILMU²:** For retrieving academic information through authorized access.
+- **Hosting providers:** If the Bot is deployed on external infrastructure.
+
+Information may also be disclosed when required by applicable law or when necessary to protect the security of the service and its users.
+
+## 7. Data Security
+
+We take reasonable technical and organizational measures to protect processed information.
+
+These measures may include:
+
+- Environment variables for sensitive configuration.
+- Excluding `.env` files from Git repositories.
+- Restricting access to authentication sessions.
+- Limiting database access.
+- Avoiding the exposure of passwords and tokens in logs.
+- Applying appropriate access controls.
+
+However, no digital system can guarantee absolute security.
+
+Users are also responsible for protecting their Discord accounts, academic credentials, and devices.
+
+## 8. User Rights
+
+Depending on applicable law, users may have the right to:
+
+- Request information about personal data processed by KelasD.
+- Request correction of inaccurate personal information.
+- Request deletion of stored personal information.
+- Discontinue use of the Bot.
+- Raise concerns regarding data processing.
+
+Requests may be submitted through the official GitHub repository.
+
+## 9. Children's Privacy
+
+KelasD. is intended for educational use.
+
+The Bot is not specifically designed to collect personal information from children. Users must comply with applicable age requirements and the terms of the services they use, including Discord.
+
+## 10. Third-Party Services
+
+KelasD. may interact with third-party platforms.
+
+We are not responsible for the independent privacy practices, availability, or security policies of those platforms.
+
+Users should review the privacy policies of the relevant services:
+
+- Discord Privacy Policy: https://discord.com/privacy
+- UPN Veteran Jawa Timur / ILMU²: Refer to the institution's applicable privacy policies and terms.
+
+## 11. Changes to This Privacy Policy
+
+This Privacy Policy may be updated periodically to reflect changes in Bot functionality, data processing practices, or applicable legal requirements.
+
+Updates will be published through the official KelasD. GitHub repository.
+
+## 12. Contact Information
+
+For privacy-related questions, requests, or concerns, please contact the project maintainer through:
+
+**GitHub Repository:** [Insert Your GitHub Repository URL]
+
+---
+
+*By using KelasD. – Academic Assistant, you acknowledge that you have read and understood this Privacy Policy.*
