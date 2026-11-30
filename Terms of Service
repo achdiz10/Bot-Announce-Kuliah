@@ -1,0 +1,115 @@
+# Terms of Service
+**KelasD. – Academic Assistant**
+
+*Last Updated: November 30, 2026*
+
+## 1. Introduction
+
+Welcome to KelasD. – Academic Assistant ("KelasD.", "the Bot", "we", "our", or "us").
+
+KelasD. is a Discord bot designed to assist students in monitoring academic activities, including course announcements, assignments, deadlines, and academic reminders through integration with the ILMU² academic learning platform of UPN Veteran Jawa Timur.
+
+By inviting, accessing, or using KelasD., you agree to comply with these Terms of Service ("Terms"). If you do not agree with these Terms, please discontinue using the Bot.
+
+## 2. Services and Features
+
+KelasD. may provide the following features:
+
+- Monitoring academic announcements from enrolled courses.
+- Detecting and displaying newly published assignments.
+- Providing assignment deadline information.
+- Sending automated reminders before assignment deadlines.
+- Displaying course and academic activity information.
+- Synchronizing available academic information from ILMU².
+- Providing status information and bot commands through Discord.
+
+Features may be updated, modified, suspended, or discontinued at any time.
+
+## 3. User Responsibilities
+
+By using KelasD., you agree to:
+
+1. Provide accurate information when configuring the Bot.
+2. Use the Bot only for legitimate educational and academic purposes.
+3. Keep your Discord account and academic account credentials confidential.
+4. Avoid attempting to access academic information belonging to other users.
+5. Not exploit, disrupt, reverse engineer, or misuse the Bot or its infrastructure.
+6. Comply with Discord's Terms of Service and Community Guidelines.
+7. Comply with applicable university policies and academic platform rules.
+
+Users are responsible for ensuring that their use of the Bot is authorized by the relevant academic platform and institution.
+
+## 4. Academic Platform Integration
+
+KelasD. may retrieve academic information from ILMU² or other authorized academic services.
+
+KelasD. is an independent, community-developed project and is not an official product of UPN Veteran Jawa Timur, Discord, or the developers of the ILMU² platform unless explicitly stated otherwise.
+
+KelasD. does not own or control the academic information displayed through the Bot.
+
+Users must have legitimate access to the academic accounts and courses they connect to the Bot.
+
+## 5. Accuracy and Availability
+
+KelasD. is provided as an academic assistance tool.
+
+We do not guarantee that:
+
+- All announcements will be detected immediately.
+- Assignment information will always be complete or accurate.
+- Deadline reminders will always be delivered on time.
+- The Bot will operate without interruption or technical errors.
+- Information retrieved from external academic platforms will always be available.
+
+Users should always verify important academic information, particularly assignment deadlines and announcements, directly through the official ILMU² platform.
+
+KelasD. must not be considered the sole source of academic information.
+
+## 6. User Data and Account Security
+
+Users are responsible for protecting their Discord and academic account credentials.
+
+KelasD. should only process information necessary to provide its academic assistance features.
+
+Users must not share passwords, authentication tokens, or other confidential credentials publicly, including through Discord messages, GitHub repositories, or issue reports.
+
+Further information about data collection, processing, storage, and deletion is described in our Privacy Policy.
+
+## 7. Service Modifications and Termination
+
+We reserve the right to:
+
+- Modify or discontinue any feature.
+- Temporarily suspend the Bot for maintenance.
+- Restrict access in cases of misuse or security concerns.
+- Remove access to users who violate these Terms.
+
+Users may discontinue using KelasD. at any time.
+
+## 8. Limitation of Liability
+
+To the maximum extent permitted by applicable law, KelasD. and its developers shall not be liable for:
+
+- Missed assignments or academic deadlines.
+- Delayed or failed notifications.
+- Inaccurate or incomplete academic information.
+- Temporary service interruptions.
+- Issues caused by Discord, ILMU², internet connectivity, or other third-party services.
+
+Users remain responsible for checking their academic obligations through official university channels.
+
+## 9. Changes to These Terms
+
+These Terms may be updated periodically.
+
+Any changes will be published through the official KelasD. GitHub repository. Continued use of the Bot after changes become effective constitutes acceptance of the updated Terms, to the extent permitted by applicable law.
+
+## 10. Contact
+
+For questions, suggestions, or concerns regarding these Terms, please contact the project maintainer through the official GitHub repository:
+
+**GitHub Repository:** [Insert Your GitHub Repository URL]
+
+---
+
+*By using KelasD. – Academic Assistant, you acknowledge that you have read and understood these Terms of Service.*
